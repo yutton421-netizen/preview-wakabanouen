@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>若葉農園｜紀の川市の桃農家・農家民泊いっぷく亭</title>
+<meta name="description" content="和歌山県紀の川市桃山町で「あら川の桃」を作る桃農家、若葉農園。農家民泊「いっぷく亭」は素泊まり、中学生以上4,800円。桃狩りや柿狩り、タケノコ掘りなど季節の体験もできます。ご予約は電話かメールでどうぞ。">
+<meta name="theme-color" content="#0F2421">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:site_name" content="若葉農園">
+<meta property="og:title" content="若葉農園｜紀の川市の桃農家・農家民泊いっぷく亭">
+<meta property="og:description" content="「あら川の桃」の町で、いっぷくする。紀の川市桃山町の桃農家と、農家民泊「いっぷく亭」。">
+<meta property="og:image" content="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=65&amp;w=1200&amp;h=630&amp;auto=format&amp;fit=crop">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231C3A36'/%3E%3Ctext x='32' y='48' font-size='46' text-anchor='middle' fill='%23FADBCE' font-family='serif'%3E若%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&amp;family=Zen+Antique+Soft&amp;display=swap">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "若葉農園",
+  "address": {
+    "@type": "PostalAddress",
+    "addressRegion": "和歌山県",
+    "addressLocality": "紀の川市桃山町",
+    "streetAddress": "元205-2"
+  },
+  "telephone": "080-5340-2789",
+  "email": "peachnext@wakabanouen.com"
+}
+</script>
+<script>document.documentElement.className = 'js';</script>
+<style>
+:root {
+  /* 色：桃の葉の深緑／桃の肌の淡い色／熟した桃の紅（予約の導線だけ） */
+  --leaf: #1C3A36;
+  --peach: #FADBCE;
+  --ripe: #B8383A;
+  --leaf-deep: #0F2421;
+  --leaf-soft: #3F5C52;
+  --peach-dim: #A9C4B6;
+  --rule-light: #E2B7A6;
+  --rule-dark: #3F5F58;
+  /* 文字 */
+  --display: "Zen Antique Soft", "Hiragino Mincho ProN", "Yu Mincho", serif;
+  --body: "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+  /* 余白・角丸 */
+  --side: 20px;
+  --section: 96px;
+  --radius: 4px;
+  --bar: 56px;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; padding-bottom: calc(var(--bar) + env(safe-area-inset-bottom)); background: var(--leaf-deep); color: var(--leaf); font-family: var(--body); font-size: 16px; line-height: 1.8; overflow-wrap: anywhere; }
+h1, h2, h3, p, dl, dd, ul, address { margin: 0; padding: 0; font-style: normal; list-style: none; }
+img { display: block; width: 100%; height: auto; object-fit: cover; background: #8C7A70; filter: saturate(.9) contrast(1.04); }
+a { color: inherit; }
+p, dd { word-break: auto-phrase; text-wrap: pretty; }
+.container { width: 100%; max-width: 1180px; margin: 0 auto; padding: 0 var(--side); }
+.line { display: inline-block; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+
+/* 見出し */
+h2, h3 { font-family: var(--display); font-weight: 400; line-height: 1.4; }
+h2 { font-size: 28px; letter-spacing: .08em; }
+h3 { font-size: 21px; letter-spacing: .06em; }
+.label { display: block; margin-bottom: 16px; font-family: var(--body); font-size: 13px; font-weight: 400; letter-spacing: .16em; line-height: 1.4; color: var(--leaf-soft); }
+.dark .label, .final .label { color: var(--peach-dim); }
+
+/* ボタン */
+.actions { display: grid; gap: 16px; }
+.button { display: flex; align-items: center; justify-content: center; min-height: 64px; padding: 12px 16px; border: 1px solid currentColor; border-radius: var(--radius); font-weight: 700; line-height: 1.4; text-align: center; text-decoration: none; transition: background-color .2s, color .2s; }
+.button-tel { border-color: var(--ripe); background: var(--ripe); color: #fff; }
+.button-tel:hover { background: #CC4A48; }
+.button-mail:hover { background: var(--peach); color: var(--leaf); }
+
+/* ヘッダー */
+.header { position: absolute; inset: 0 0 auto; z-index: 3; color: #fff; }
+.header .container { display: flex; align-items: center; justify-content: space-between; padding-top: 16px; padding-bottom: 16px; }
+.brand { display: inline-flex; align-items: center; min-height: 44px; font-family: var(--display); font-weight: 400; font-size: 20px; letter-spacing: .12em; text-decoration: none; }
+.header-tel { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; background: var(--ripe); color: #fff; font-size: 14px; font-weight: 700; text-decoration: none; }
+
+/* ファーストビュー：桃箱の焼き印のように、2文字ずつ組んだ農園名 */
+.hero { position: relative; display: flex; min-height: 100vh; min-height: 100svh; overflow: hidden; background: var(--leaf-deep); color: #fff; }
+.hero-photo { position: absolute; inset: 0; }
+.hero-photo img { height: 100%; object-position: 60% 40%; animation: slow-zoom 20s ease-out both; }
+.hero-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 36, 33, .66) 0%, rgba(15, 36, 33, .34) 11%, rgba(15, 36, 33, .2) 20%, rgba(15, 36, 33, .56) 36%, rgba(15, 36, 33, .68) 52%, rgba(15, 36, 33, .9) 74%, rgba(15, 36, 33, .96) 100%); }
+@keyframes slow-zoom { from { transform: scale(1); } to { transform: scale(1.08); } }
+.hero .container { position: relative; display: flex; flex-direction: column; justify-content: flex-end; padding-top: 80px; padding-bottom: 24px; }
+.hero-title { --size: min(30vw, 16svh); display: flex; gap: calc(var(--size) * .16); align-items: stretch; }
+.hero-name { margin-left: calc(var(--size) * -.04); font-family: var(--display); font-weight: 400; font-size: var(--size); line-height: 1.04; }
+.nm { display: block; white-space: nowrap; }
+.inn { padding-left: 12px; border-left: 1px solid rgba(255, 255, 255, .6); font-family: var(--display); font-size: clamp(20px, calc(var(--size) * .23), 34px); line-height: 1.3; letter-spacing: .1em; white-space: nowrap; writing-mode: vertical-rl; }
+.hero-catch { margin-top: 24px; font-family: var(--display); font-size: clamp(24px, 7.4vw, 36px); line-height: 1.4; letter-spacing: .04em; }
+.hero-sub { margin-top: 8px; }
+.hero .actions { gap: 8px; margin-top: 16px; }
+
+/* セクション共通 */
+.section { padding: var(--section) 0; background: var(--peach); }
+.dark { background: var(--leaf); color: var(--peach); }
+.text { margin-top: 24px; }
+
+/* 選ばれる理由 */
+.reasons { display: grid; gap: 56px; margin-top: 48px; }
+.reason img { aspect-ratio: 3 / 2; border-radius: var(--radius); }
+.reason-body { display: grid; grid-template-columns: 48px 1fr; padding-top: 16px; margin-top: 16px; border-top: 1px solid var(--leaf); }
+.number { font-family: var(--display); font-size: 24px; line-height: 1.4; }
+.reason h3 { font-size: 24px; }
+.reason p { grid-column: 2; margin-top: 8px; }
+
+/* 農園の紹介：桃の花の園を画面いっぱいに */
+.orchard { position: relative; isolation: isolate; display: flex; align-items: flex-end; min-height: 640px; overflow: hidden; background: var(--leaf-deep); color: #fff; }
+.orchard > img { position: absolute; z-index: -2; inset: 0; height: 100%; object-position: 40% 50%; }
+.orchard::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(270deg, rgba(15, 36, 33, .72) 0%, rgba(15, 36, 33, 0) 40%), linear-gradient(180deg, rgba(15, 36, 33, .12) 0%, rgba(15, 36, 33, .3) 40%, rgba(15, 36, 33, .92) 88%); }
+.orchard .label { color: #fff; }
+.orchard .container { padding-top: 240px; padding-bottom: 56px; }
+.orchard-line { position: absolute; top: 40px; right: 20px; font-family: var(--display); font-size: 28px; line-height: 1.6; letter-spacing: .16em; writing-mode: vertical-rl; text-shadow: 0 0 24px rgba(15, 36, 33, .9); }
+.branch { padding: 64px 0 var(--section); }
+.branch .container { display: grid; gap: 24px; }
+.branch img { aspect-ratio: 4 / 3; border-radius: var(--radius); }
+.branch p { margin-top: 8px; }
+
+/* 体験：果物ごとの帯をすきまなく並べる */
+.plays-section { padding-bottom: 0; }
+.plays { margin-top: 48px; }
+.play { position: relative; isolation: isolate; display: flex; flex-direction: column; justify-content: flex-end; height: 56vw; min-height: 208px; padding: 20px; overflow: hidden; background: var(--leaf-deep); color: #fff; }
+.play img { position: absolute; z-index: -2; inset: 0; height: 100%; }
+.play::after { content: ""; position: absolute; z-index: -1; inset: 0; background: linear-gradient(180deg, rgba(15, 36, 33, 0) 20%, rgba(15, 36, 33, .84) 82%); }
+.play h3 { font-size: 32px; line-height: 1.3; }
+
+/* 宿泊案内 */
+.price { margin-top: 40px; }
+.price > p { color: var(--peach-dim); }
+.price-list { margin-top: 8px; border-top: 1px solid var(--rule-dark); }
+.price-list div { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0 16px; padding: 16px 0; border-bottom: 1px solid var(--rule-dark); }
+.price-list dd { font-family: var(--display); font-size: 44px; line-height: 1.2; white-space: nowrap; }
+.price-list small { font-size: .5em; }
+.guide { margin-top: 24px; }
+.guide div { display: grid; grid-template-columns: 4em 1fr; gap: 16px; padding: 12px 0; }
+.guide dt { color: var(--peach-dim); }
+.guide-actions { margin-top: 40px; }
+
+/* 農園について */
+.facts { margin-top: 32px; border-top: 1px solid var(--leaf); }
+.facts li { padding: 16px 0; border-bottom: 1px solid var(--rule-light); font-family: var(--display); font-size: 28px; line-height: 1.4; letter-spacing: .04em; }
+.about-photo { margin-top: 40px; }
+.about-photo img { aspect-ratio: 4 / 5; border-radius: var(--radius); }
+
+/* アクセス */
+.info { margin-top: 32px; border-top: 1px solid var(--rule-dark); }
+.info div { padding: 16px 0; border-bottom: 1px solid var(--rule-dark); }
+.info dt { color: var(--peach-dim); }
+.info a, .footer a { display: inline-flex; align-items: center; min-height: 44px; text-underline-offset: 4px; }
+.info a { font-weight: 700; }
+.info .sub-tel { font-weight: 400; }
+.map { margin-top: 40px; }
+.map iframe { display: block; width: 100%; height: 340px; border: 0; background: var(--rule-dark); }
+.map a { display: inline-flex; align-items: center; min-height: 48px; margin-top: 8px; text-underline-offset: 4px; }
+
+/* よくある質問 */
+.faq { margin-top: 32px; border-top: 1px solid var(--rule-light); }
+.faq h3 { font-size: 18px; letter-spacing: .04em; }
+.faq-button { display: flex; align-items: center; justify-content: space-between; gap: 16px; width: 100%; min-height: 72px; padding: 16px 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer; }
+.faq-mark { position: relative; flex: none; width: 16px; height: 16px; }
+.faq-mark::before, .faq-mark::after { content: ""; position: absolute; top: 7px; left: 0; width: 16px; height: 2px; background: currentColor; transition: transform .2s; }
+.faq-button[aria-expanded="false"] .faq-mark::after { transform: rotate(90deg); }
+.faq-item { border-bottom: 1px solid var(--rule-light); }
+.faq-answer { padding: 0 0 24px; }
+
+.faq-answer a { display: inline-flex; align-items: center; min-height: 44px; }
+
+/* 最後のご案内 */
+.final { position: relative; overflow: hidden; background: var(--leaf-deep); color: #fff; }
+.final-photo { position: absolute; inset: 0; }
+.final-photo img { height: 100%; object-position: 30% 50%; }
+.final-photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15, 36, 33, .4), rgba(15, 36, 33, .66) 36%, #0F2421); }
+.final .container { position: relative; padding-top: 160px; padding-bottom: 96px; }
+.final h2 { font-size: clamp(23px, 7.2vw, 36px); letter-spacing: .04em; }
+.final .label { color: #fff; }
+.final p { margin-top: 16px; }
+.final .actions { margin-top: 40px; }
+.final .button { min-height: 72px; font-size: 18px; }
+
+/* フッター */
+.footer { padding: 64px 0 40px; background: var(--leaf-deep); color: var(--peach); }
+.footer-name { font-family: var(--display); font-weight: 400; font-size: 24px; letter-spacing: .08em; line-height: 1.4; }
+.footer address { margin-top: 16px; }
+.footer-note { margin-top: 24px; }
+.trial { margin-top: 24px; font-size: 12px; color: var(--peach-dim); }
+
+/* 固定バー（スマホのみ） */
+.tel-bar { position: fixed; inset: auto 0 0; z-index: 5; display: flex; align-items: center; justify-content: center; height: calc(var(--bar) + env(safe-area-inset-bottom)); padding-bottom: env(safe-area-inset-bottom); background: var(--ripe); color: #fff; font-weight: 700; font-size: 17px; text-decoration: none; visibility: hidden; transform: translateY(100%); transition: transform .25s, visibility .25s; }
+.tel-bar.is-visible { visibility: visible; transform: none; }
+.tel-bar:focus-visible { outline-offset: -6px; }
+
+/* フェードイン */
+.js .fade { opacity: 0; transform: translateY(16px); transition: opacity .6s ease, transform .6s ease; transition-delay: var(--delay, 0s); }
+.js .fade.is-visible { opacity: 1; transform: none; }
+
+@media (max-width: 767px) and (max-height: 700px) {
+  .hero-photo::after { background: linear-gradient(180deg, rgba(15, 36, 33, .66) 0%, rgba(15, 36, 33, .36) 14%, rgba(15, 36, 33, .6) 46%, rgba(15, 36, 33, .92) 100%); }
+  .hero .container { padding-top: 72px; padding-bottom: 16px; }
+  .hero-title { --size: min(30vw, 15svh); }
+  .hero-catch { margin-top: 12px; }
+  .hero-sub { margin-top: 4px; line-height: 1.6; }
+  .hero .actions { margin-top: 12px; }
+  .hero .button { min-height: 48px; padding: 8px; }
+}
+@media (min-width: 768px) {
+  :root { --side: 40px; --section: 136px; }
+  body { padding-bottom: 0; }
+  .tel-bar { display: none; }
+  h2 { font-size: 40px; }
+  h3 { font-size: 24px; }
+  .actions { grid-template-columns: 1fr 1fr; }
+  .header .container { padding-top: 24px; }
+  .hero .container { padding-top: 104px; padding-bottom: 56px; }
+  .hero-title { --size: min(26vw, 21svh, 240px); }
+  .inn { padding-left: 16px; }
+  .hero-catch, .final h2 { font-size: 40px; }
+  .hero .actions { gap: 16px; margin-top: 24px; }
+  .reasons { grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 64px; }
+  .reason-body { display: block; }
+  .number { display: block; margin-bottom: 8px; }
+  .split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: start; }
+  .orchard { min-height: max(680px, 56vw); }
+  .orchard .container { padding-bottom: 96px; }
+  .orchard-line { top: 80px; right: max(40px, calc((100vw - 1100px) / 2)); font-size: 40px; }
+  .branch { padding-top: 120px; }
+  .branch .container { grid-template-columns: 3fr 2fr; gap: 64px; align-items: end; }
+  .plays-section .text { margin-top: 16px; }
+  .plays { display: grid; grid-template-columns: repeat(5, 1fr); margin-top: 64px; }
+  .play { height: max(520px, 46vw); max-height: 760px; padding: 24px 16px 32px; }
+  .play h3 { font-size: clamp(22px, 2.6vw, 40px); white-space: nowrap; letter-spacing: .02em; }
+  .price, .about-photo, .map, .faq { margin-top: 0; }
+  .price-list dd { font-size: clamp(48px, 5.6vw, 72px); }
+  .guide-actions { grid-column: 1 / -1; max-width: 720px; margin-top: 0; }
+  .facts li { padding: 24px 0; font-size: clamp(28px, 3.6vw, 40px); }
+  .map iframe { height: 480px; }
+  .final .container { padding-top: 240px; padding-bottom: 136px; }
+  .final .actions { max-width: 800px; }
+  .footer { padding: 88px 0 56px; }
+}
+@media (min-width: 1024px) {
+  .hero-photo img { object-position: 50% 46%; }
+  .hero-photo::after { background: linear-gradient(90deg, rgba(15, 36, 33, .72) 0%, rgba(15, 36, 33, .44) 40%, rgba(15, 36, 33, 0) 66%), linear-gradient(180deg, rgba(15, 36, 33, .5) 0%, rgba(15, 36, 33, .06) 24%, rgba(15, 36, 33, .2) 52%, rgba(15, 36, 33, .9) 100%); }
+  .hero-foot { display: grid; grid-template-columns: 1fr 440px; gap: 0 40px; align-items: end; }
+  .hero-foot .actions { grid-template-columns: 1fr; margin-top: 0; gap: 8px; }
+}
+@media (min-width: 768px) and (max-height: 500px) {
+  .hero-photo::after { background: linear-gradient(180deg, rgba(15, 36, 33, .7) 0%, rgba(15, 36, 33, .56) 50%, rgba(15, 36, 33, .9) 100%); }
+  .hero .container { padding-top: 60px; padding-bottom: 12px; }
+  .hero-title { --size: 64px; }
+  .inn { font-size: 15px; letter-spacing: 0; }
+  .hero-catch { margin-top: 8px; font-size: 24px; }
+  .hero-sub { margin-top: 0; }
+  .hero .actions { margin-top: 8px; }
+  .hero .button { min-height: 46px; padding: 8px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .js .fade { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<!-- ヘッダー -->
+<header class="header">
+  <div class="container">
+    <a class="brand" href="#top">若葉農園</a>
+    <a class="header-tel" href="tel:08053402789">電話する</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ファーストビュー -->
+  <section class="hero">
+    <div class="hero-photo">
+      <img src="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=56&amp;w=1800&amp;h=1350&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.5"
+          srcset="https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=56&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.5 800w, https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=56&amp;w=1800&amp;h=1350&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.5 1800w"
+          sizes="(min-width: 768px) 100vw, 170vw" width="1800" height="1350" loading="eager" fetchpriority="high"
+          alt="葉のあいだに鈴なりに実った、畑の桃"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1590123471813-366f7ac75045?q=56&amp;w=1800&amp;h=1350&amp;auto=format&amp;fit=crop'">
+    </div>
+    <div class="container">
+      <div class="hero-title">
+        <h1 class="hero-name"><span class="nm">若葉</span><span class="nm">農園</span></h1>
+        <p class="inn">農家民泊 いっぷく亭</p>
+      </div>
+      <div class="hero-foot">
+        <div>
+          <p class="hero-catch"><span class="line">「あら川の桃」の町で、</span><br><span class="line">いっぷくする。</span></p>
+          <p class="hero-sub"><span class="line">紀の川市桃山町の桃農家が営む、</span><span class="line">素泊まりの宿です。</span></p>
+        </div>
+        <div class="actions">
+          <a class="button button-tel" href="tel:08053402789">電話で予約・問い合わせる</a>
+          <a class="button button-mail" href="mailto:peachnext@wakabanouen.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 選ばれる理由 -->
+  <section class="section">
+    <div class="container">
+      <h2><span class="label" lang="en">REASON</span><span class="line">桃を育てる人の、</span><span class="line">となりに泊まる。</span></h2>
+      <div class="reasons">
+        <article class="reason fade" style="--delay: 0.0s">
+          <img src="https://images.unsplash.com/photo-1521243495304-138a02be58e2?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1521243495304-138a02be58e2?q=60&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1521243495304-138a02be58e2?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop 1000w"
+          sizes="(min-width: 768px) 34vw, 100vw" width="1000" height="667" loading="lazy"
+          alt="うぶ毛におおわれた、とれたての桃"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1629226182720-f0a169fc9a8e?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop'">
+          <div class="reason-body"><span class="number" aria-hidden="true">01</span>
+          <h3><span class="line">「あら川の桃」を、</span><span class="line">つくる農家。</span></h3>
+          <p>紀の川市桃山町の桃農家です。<span class="line">完全有機栽培と、</span>農薬3割減を掲げています。</p></div>
+        </article>
+        <article class="reason fade" style="--delay: 0.1s">
+          <img src="https://images.unsplash.com/photo-1603638925702-37e1936b6d19?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1603638925702-37e1936b6d19?q=60&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1603638925702-37e1936b6d19?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop 1000w"
+          sizes="(min-width: 768px) 34vw, 100vw" width="1000" height="667" loading="lazy"
+          alt="葉つきのミカンを、布の上に置いたところ"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1577041249022-26cc744ddda3?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop'">
+          <div class="reason-body"><span class="number" aria-hidden="true">02</span>
+          <h3><span class="line">季節の実りを、</span><span class="line">自分でとる。</span></h3>
+          <p>桃狩り、柿狩り、ミカン狩り、タケノコ掘り。訪ねる季節で、出会う味が変わります。</p></div>
+        </article>
+        <article class="reason fade" style="--delay: 0.2s">
+          <img src="https://images.unsplash.com/photo-1667120247725-b22abc963b0d?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.62"
+          srcset="https://images.unsplash.com/photo-1667120247725-b22abc963b0d?q=60&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.62 800w, https://images.unsplash.com/photo-1667120247725-b22abc963b0d?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop&amp;crop=focalpoint&amp;fp-y=.62 1000w"
+          sizes="(min-width: 768px) 34vw, 100vw" width="1000" height="667" loading="lazy"
+          alt="農家の屋根の向こうに、実をつけた柿の木"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1576714047433-c5f32378a30b?q=60&amp;w=1000&amp;h=667&amp;auto=format&amp;fit=crop'">
+          <div class="reason-body"><span class="number" aria-hidden="true">03</span>
+          <h3><span class="line">農家の暮らしに、</span><span class="line">ひと晩まざる。</span></h3>
+          <p>農家民泊「いっぷく亭」は、素泊まりのみ。畑のある毎日のなかに泊まれます。</p></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 農園の紹介 -->
+  <section class="dark">
+    <div class="orchard">
+      <img src="https://images.unsplash.com/photo-1773746685978-a189e5b87b3b?q=58&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1773746685978-a189e5b87b3b?q=58&amp;w=800&amp;h=533&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1773746685978-a189e5b87b3b?q=58&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop 1800w"
+          sizes="(min-width: 768px) 100vw, 250vw" width="1800" height="1200" loading="lazy"
+          alt="枝いっぱいに花をつけた、桃の畑"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=58&amp;w=1800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+      <p class="orchard-line" aria-hidden="true">花の先に、桃がある。</p>
+      <div class="container">
+        <h2><span class="label" lang="en">FARM</span><span class="line">「あら川の桃」は、</span><span class="line">この畑から。</span></h2>
+        <p class="text"><span class="line">桃の花が散ると、</span><span class="line">枝に小さな実がつきます。</span><br><span class="line">その実を育てるのが、</span><span class="line">桃農家の仕事です。</span></p>
+      </div>
+    </div>
+    <div class="branch">
+      <div class="container">
+        <div class="fade"><img src="https://images.unsplash.com/photo-1715069087312-88b9b0ccee00?q=60&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1715069087312-88b9b0ccee00?q=60&amp;w=800&amp;h=600&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1715069087312-88b9b0ccee00?q=60&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop 1200w"
+          sizes="(min-width: 768px) 60vw, 100vw" width="1200" height="900" loading="lazy"
+          alt="枝先に寄りそって実った、ふたつの桃"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=60&amp;w=1200&amp;h=900&amp;auto=format&amp;fit=crop'"></div>
+        <div class="fade">
+          <h3><span class="line">桃の産地に、</span><span class="line">宿がひとつ。</span></h3>
+          <p>若葉農園は、農家民泊も営んでいます。<br>名前は「いっぷく亭」。<br>桃山町で足をのばして、ひと休みできます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 体験の紹介 -->
+  <section class="section plays-section">
+    <div class="container split">
+      <h2><span class="label" lang="en">EXPERIENCE</span><span class="line">もいで、掘って、</span><span class="line">焼いて、食べる。</span></h2>
+      <p class="text">体験できる内容は、季節で変わります。<br>やってみたいことを、予約のときにお聞かせください。</p>
+    </div>
+    <div class="plays">
+      <article class="play">
+        <img src="https://images.unsplash.com/photo-1590123471813-366f7ac75045?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1590123471813-366f7ac75045?q=60&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1590123471813-366f7ac75045?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="800" height="1200" loading="lazy"
+          alt="日ざしを浴びて、枝で色づく桃"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1595743825637-cdafc8ad4173?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+        <h3>桃狩り</h3>
+        <p>枝の桃に、手をのばす。</p>
+      </article>
+      <article class="play">
+        <img src="https://images.unsplash.com/photo-1576714047433-c5f32378a30b?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1576714047433-c5f32378a30b?q=60&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1576714047433-c5f32378a30b?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="800" height="1200" loading="lazy"
+          alt="盆に並べた、つやのある柿"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1667120247725-b22abc963b0d?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+        <h3>柿狩り</h3>
+        <p>色づいた柿を、ひとつずつ。</p>
+      </article>
+      <article class="play">
+        <img src="https://images.unsplash.com/photo-1730815048561-45df6f7f331d?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1730815048561-45df6f7f331d?q=60&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1730815048561-45df6f7f331d?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="800" height="1200" loading="lazy"
+          alt="焼く前の、皮の赤いさつまいもの山"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1648768940344-9e110879e0c0?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+        <h3>焼き芋作り</h3>
+        <p>焼けるまで、待つのも楽しい。</p>
+      </article>
+      <article class="play">
+        <img src="https://images.unsplash.com/photo-1577041249022-26cc744ddda3?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1577041249022-26cc744ddda3?q=60&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1577041249022-26cc744ddda3?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="800" height="1200" loading="lazy"
+          alt="葉をつけたまま摘んだ、色の濃いミカン"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1603638925702-37e1936b6d19?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+        <h3>ミカン狩り</h3>
+        <p>摘んだそばから、香りが立つ。</p>
+      </article>
+      <article class="play">
+        <img src="https://images.unsplash.com/photo-1511364033374-07ffa0c99c4c?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1511364033374-07ffa0c99c4c?q=60&amp;w=400&amp;h=600&amp;auto=format&amp;fit=crop 400w, https://images.unsplash.com/photo-1511364033374-07ffa0c99c4c?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop 800w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="800" height="1200" loading="lazy"
+          alt="青い竹がまっすぐに立つ竹林"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1773746685978-a189e5b87b3b?q=60&amp;w=800&amp;h=1200&amp;auto=format&amp;fit=crop'">
+        <h3>タケノコ掘り</h3>
+        <p>土の下を、さぐりあてる。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 宿泊案内 -->
+  <section class="section dark">
+    <div class="container split">
+      <div>
+        <h2><span class="label" lang="en">STAY</span><span class="line">「いっぷく亭」は、</span><span class="line">素泊まりの宿。</span></h2>
+        <dl class="guide">
+          <div><dt>宿泊</dt><dd>素泊まりのみ</dd></div>
+          <div><dt>営業</dt><dd>7月を除く通年</dd></div>
+          <div><dt>定員</dt><dd>5名程度</dd></div>
+          <div><dt>予約</dt><dd>電話（携帯）かメールで<span class="line">受け付けています。</span></dd></div>
+        </dl>
+      </div>
+      <div class="price">
+        <p>素泊まり料金</p>
+        <dl class="price-list">
+          <div><dt>中学生以上</dt><dd>4,800<small>円</small></dd></div>
+          <div><dt>小学生</dt><dd>3,000<small>円</small></dd></div>
+          <div><dt>3歳以上小学生未満</dt><dd>1,500<small>円</small></dd></div>
+        </dl>
+      </div>
+      <div class="actions guide-actions">
+          <a class="button button-tel" href="tel:08053402789">電話で予約・問い合わせる</a>
+          <a class="button button-mail" href="mailto:peachnext@wakabanouen.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+  <!-- 農園について -->
+  <section class="section">
+    <div class="container split">
+      <div class="fade">
+        <h2><span class="label" lang="en">ABOUT</span><span class="line">土をつくり、</span><span class="line">人を迎えてきた。</span></h2>
+        <ul class="facts">
+          <li>完全有機栽培</li>
+          <li>農薬3割減</li>
+          <li>WWOOFホスト登録12年</li>
+        </ul>
+        <p class="text">はじめの2つは、桃づくりで掲げていることです。<br>WWOOFは、農家と手伝う人をつなぐ仕組みです。<br>畑に来る人を、ホストとして迎えてきました。</p>
+      </div>
+      <div class="about-photo fade"><img src="https://images.unsplash.com/photo-1629226182720-f0a169fc9a8e?q=60&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1629226182720-f0a169fc9a8e?q=60&amp;w=800&amp;h=1000&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1629226182720-f0a169fc9a8e?q=60&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop 1000w"
+          sizes="(min-width: 768px) 46vw, 100vw" width="1000" height="1250" loading="lazy"
+          alt="赤みのさした黄色い桃を、いっぱいに積んだところ"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1521243495304-138a02be58e2?q=60&amp;w=1000&amp;h=1250&amp;auto=format&amp;fit=crop'"></div>
+    </div>
+  </section>
+
+  <!-- アクセス -->
+  <section class="section dark">
+    <div class="container split">
+      <div>
+        <h2><span class="label" lang="en">ACCESS</span><span class="line">桃の名がつく町に、</span><span class="line">農園があります。</span></h2>
+        <dl class="info">
+          <div><dt>所在地</dt><dd>和歌山県紀の川市<span class="line">桃山町元205-2</span></dd></div>
+          <div><dt>電話（携帯）</dt><dd><a href="tel:08053402789">080-5340-2789</a></dd></div>
+          <div><dt>TEL/FAX</dt><dd><a class="sub-tel" href="tel:0736661104">0736-66-1104</a></dd></div>
+          <div><dt>メール</dt><dd><a href="mailto:peachnext@wakabanouen.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">peachnext@wakabanouen.com</a></dd></div>
+        </dl>
+      </div>
+      <div class="map">
+        <iframe src="https://maps.google.com/maps?q=%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E7%B4%80%E3%81%AE%E5%B7%9D%E5%B8%82%E6%A1%83%E5%B1%B1%E7%94%BA%E5%85%83205-2+%E8%8B%A5%E8%91%89%E8%BE%B2%E5%9C%92&amp;output=embed" title="若葉農園の地図（和歌山県紀の川市桃山町元205-2）" loading="lazy"></iframe>
+        <a href="https://maps.google.com/maps?q=%E5%92%8C%E6%AD%8C%E5%B1%B1%E7%9C%8C%E7%B4%80%E3%81%AE%E5%B7%9D%E5%B8%82%E6%A1%83%E5%B1%B1%E7%94%BA%E5%85%83205-2+%E8%8B%A5%E8%91%89%E8%BE%B2%E5%9C%92" target="_blank" rel="noopener">Googleマップで開く</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- よくある質問 -->
+  <section class="section">
+    <div class="container split">
+      <h2><span class="label" lang="en">QUESTIONS</span><span class="line">泊まる前に、</span><span class="line">知っておきたいこと。</span></h2>
+      <div class="faq">
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-1">食事は付きますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-1"><p>付きません。「いっぷく亭」は、素泊まりのみの農家民泊です。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-2">どんな体験ができますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-2"><p>桃狩り、柿狩り、焼き芋作り、ミカン狩り、タケノコ掘りなどです。希望は予約のときにお聞かせください。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-3">営業していない時期はありますか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-3"><p>7月はお休みです。7月を除いて、通年で営業しています。</p></div>
+          </div>
+          <div class="faq-item">
+            <h3><button class="faq-button" type="button" aria-expanded="true" aria-controls="faq-4">予約はどうすればいいですか？<span class="faq-mark" aria-hidden="true"></span></button></h3>
+            <div class="faq-answer" id="faq-4"><p>電話かメールでお問い合わせください。電話は<a href="tel:08053402789">080-5340-2789</a>（携帯）です。</p></div>
+          </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 最後のご案内 -->
+  <section class="final">
+    <div class="final-photo"><img src="https://images.unsplash.com/photo-1692561796478-3c43d6656e42?q=55&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop"
+          srcset="https://images.unsplash.com/photo-1692561796478-3c43d6656e42?q=55&amp;w=800&amp;h=534&amp;auto=format&amp;fit=crop 800w, https://images.unsplash.com/photo-1692561796478-3c43d6656e42?q=55&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop 1600w"
+          sizes="(min-width: 768px) 100vw, 200vw" width="1600" height="1067" loading="lazy"
+          alt="朝の光のなか、箱に詰めた桃"
+          onerror="this.onerror=null;this.srcset='';this.src='https://images.unsplash.com/photo-1521243495304-138a02be58e2?q=55&amp;w=1600&amp;h=1067&amp;auto=format&amp;fit=crop'"></div>
+    <div class="container">
+      <h2><span class="label" lang="en">RESERVATION</span><span class="line">「あら川の桃」の町で、</span><br><span class="line">いっぷくする。</span></h2>
+      <p>泊まりたい日と人数を、<span class="line">電話かメールでお知らせください。</span></p>
+      <div class="actions">
+          <a class="button button-tel" href="tel:08053402789">電話で予約・問い合わせる</a>
+          <a class="button button-mail" href="mailto:peachnext@wakabanouen.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">メールで予約・問い合わせる</a>
+        </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- フッター -->
+<footer class="footer">
+  <div class="container">
+    <p class="footer-name">若葉農園</p>
+    <address>和歌山県紀の川市桃山町元205-2<br>電話（携帯） <a href="tel:08053402789">080-5340-2789</a><br>TEL/FAX <a href="tel:0736661104">0736-66-1104</a><br>メール <a href="mailto:peachnext@wakabanouen.com?subject=%E5%AE%BF%E6%B3%8A%E3%81%AE%E4%BA%88%E7%B4%84%E3%83%BB%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6">peachnext@wakabanouen.com</a></address>
+    <p class="footer-note">このサイトは若葉農園<span class="line">（農家民泊いっぷく亭）の</span>紹介ページです</p>
+    <p class="trial">このページは試作版です。制作：Web制作 沓抜勇斗／ご連絡は yutton421@gmail.com まで</p>
+  </div>
+</footer>
+
+<!-- 固定バー（スマホのみ） -->
+<a class="tel-bar" id="tel-bar" href="tel:08053402789">電話する</a>
+
+<script>
+(function () {
+  // よくある質問：JSが動くときだけ閉じておく
+  document.querySelectorAll('.faq-button').forEach(function (button) {
+    var answer = document.getElementById(button.getAttribute('aria-controls'));
+    button.setAttribute('aria-expanded', 'false');
+    answer.hidden = true;
+    button.addEventListener('click', function () {
+      var open = button.getAttribute('aria-expanded') === 'true';
+      button.setAttribute('aria-expanded', String(!open));
+      answer.hidden = open;
+    });
+  });
+
+  var fades = document.querySelectorAll('.fade');
+  var bar = document.getElementById('tel-bar');
+  if (!('IntersectionObserver' in window)) {
+    fades.forEach(function (el) { el.classList.add('is-visible'); });
+    bar.classList.add('is-visible');
+    return;
+  }
+  // スクロールに合わせて表示する（一度きり）
+  var fadeObserver = new IntersectionObserver(function (entries) {
+    entries.forEach(function (entry) {
+      if (!entry.isIntersecting) return;
+      entry.target.classList.add('is-visible');
+      fadeObserver.unobserve(entry.target);
+    });
+  }, { rootMargin: '99999px 0px -8% 0px' });
+  fades.forEach(function (el) { fadeObserver.observe(el); });
+
+  // 固定バー：ファーストビューを過ぎたら出す
+  new IntersectionObserver(function (entries) {
+    bar.classList.toggle('is-visible', !entries[0].isIntersecting);
+  }).observe(document.querySelector('.hero'));
+})();
+</script>
+<script data-goatcounter="https://yutton421.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
